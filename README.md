@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: ณิชวิจักขณ์ ราหุรักษ์
+# STUDENT ID: 690610681
